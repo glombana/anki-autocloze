@@ -7,8 +7,8 @@ in the working directory, then from the defaults below:
   ANKICONNECT_URL        http://127.0.0.1:8765
   ANKICONNECT_KEY        (empty; set it if AnkiConnect has an apiKey configured)
   AUTOCLOZE_MODEL        Cloze
-  AUTOCLOZE_TEXT_FIELD   Text
-  AUTOCLOZE_EXTRA_FIELD  Back Extra
+  AUTOCLOZE_TEXT_FIELD   (detected: the note type's first field, usually Text)
+  AUTOCLOZE_EXTRA_FIELD  (detected: "Extra" or "Back Extra", else the second field)
   AUTOCLOZE_HOME         ~/.anki-autocloze   (backups and logs)
 """
 import json, os, re, html, time, urllib.request
@@ -17,8 +17,8 @@ DEFAULTS = {
     "ANKICONNECT_URL": "http://127.0.0.1:8765",
     "ANKICONNECT_KEY": "",
     "AUTOCLOZE_MODEL": "Cloze",
-    "AUTOCLOZE_TEXT_FIELD": "Text",
-    "AUTOCLOZE_EXTRA_FIELD": "Back Extra",
+    "AUTOCLOZE_TEXT_FIELD": "",
+    "AUTOCLOZE_EXTRA_FIELD": "",
     "AUTOCLOZE_HOME": os.path.join(os.path.expanduser("~"), ".anki-autocloze"),
 }
 
@@ -37,8 +37,25 @@ def setting(name):
 
 
 def model(): return setting("AUTOCLOZE_MODEL")
-def text_field(): return setting("AUTOCLOZE_TEXT_FIELD")
-def extra_field(): return setting("AUTOCLOZE_EXTRA_FIELD")
+
+
+_fields = {}
+
+
+def _detect():
+    """Field names differ between Anki versions and languages, so read them from the note type."""
+    if not _fields:
+        try:
+            names = ac("modelFieldNames", modelName=model())
+            _fields["text"] = names[0]
+            _fields["extra"] = next((n for n in names if n in ("Extra", "Back Extra")), names[1] if len(names) > 1 else names[0])
+        except (RuntimeError, IndexError):
+            _fields["text"], _fields["extra"] = "Text", "Back Extra"
+    return _fields
+
+
+def text_field(): return setting("AUTOCLOZE_TEXT_FIELD") or _detect()["text"]
+def extra_field(): return setting("AUTOCLOZE_EXTRA_FIELD") or _detect()["extra"]
 
 
 def ac(action, **params):

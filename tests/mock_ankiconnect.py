@@ -4,7 +4,7 @@ import json, sys, re
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 NOTES, DECKS, MEDIA, NEXT = {}, {"Default"}, {}, [1700000000000]
-MODELS = {"Cloze": ["Text", "Back Extra"], "Basic": ["Front", "Back"]}
+MODELS = {"Cloze": ["Text", "Extra"], "Basic": ["Front", "Back"]}
 
 
 def norm(s): return re.sub(r"<[^>]+>", "", s).strip()

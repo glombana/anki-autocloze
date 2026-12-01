@@ -61,8 +61,8 @@ Defaults fit Anki's built-in **Cloze** note type. Override with environment vari
 | `ANKICONNECT_URL` | `http://127.0.0.1:8765` |
 | `ANKICONNECT_KEY` | empty |
 | `AUTOCLOZE_MODEL` | `Cloze` |
-| `AUTOCLOZE_TEXT_FIELD` | `Text` |
-| `AUTOCLOZE_EXTRA_FIELD` | `Back Extra` |
+| `AUTOCLOZE_TEXT_FIELD` | detected from the note type (its first field) |
+| `AUTOCLOZE_EXTRA_FIELD` | detected (`Extra` or `Back Extra`, else the second field) |
 | `AUTOCLOZE_HOME` | `~/.anki-autocloze` |
 
 To change the card style, put your own rules in an `autocloze-style.md` in your project; the
