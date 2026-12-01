@@ -1,10 +1,24 @@
 {
   "name": "anki-autocloze",
+  "displayName": "Anki AutoCloze",
   "version": "0.1.0",
   "description": "Automatically generate, illustrate, and proof Anki cloze cards from your own study sources, through the AnkiConnect add-on.",
-  "author": { "name": "Greg Lombana", "url": "https://github.com/glombana" },
+  "author": {
+    "name": "Greg Lombana",
+    "url": "https://github.com/glombana"
+  },
   "homepage": "https://github.com/glombana/anki-autocloze",
   "repository": "https://github.com/glombana/anki-autocloze",
   "license": "MIT",
-  "keywords": ["anki", "flashcards", "cloze", "spaced-repetition", "ankiconnect", "study", "medical-education"]
+  "keywords": [
+    "anki",
+    "flashcards",
+    "cloze",
+    "spaced-repetition",
+    "ankiconnect",
+    "study",
+    "medical-education"
+  ],
+  "documentationUrl": "https://github.com/glombana/anki-autocloze#readme",
+  "supportUrl": "https://github.com/glombana/anki-autocloze/issues"
 }
