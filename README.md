@@ -29,6 +29,12 @@ Requirements:
 Check the connection at any time: `python3 scripts/selftest.py`. It works only inside a
 scratch deck that it creates and removes.
 
+## Anthropic plugin directory
+
+The directory accepts skills-only plugins from unverified authors, so a Markdown-only edition
+lives in [`directory/anki-autocloze`](directory/anki-autocloze). It has the same skills, and
+Claude talks to AnkiConnect directly. The full edition below adds the scripts and the MCP server.
+
 ## What you get
 
 | Skill | Ask Claude to... | What it does |
