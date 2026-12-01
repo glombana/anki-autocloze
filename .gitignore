@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+figs/
+*.apkg
+*.pdf
+media/
+.DS_Store

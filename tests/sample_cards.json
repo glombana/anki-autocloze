@@ -1,0 +1,6 @@
+[
+ {"deck": "AutoCloze Scratch::Demo", "text": "{c1::Toupet} *fundoplications* wrap {c2::270}*°* {c3::posteriorly::anteriorly/posteriorly?}", "extra": "Partial wrap"},
+ {"deck": "AutoCloze Scratch::Demo", "text": "The *4* {c1::fat-soluble vitamins::3 words}:<br><br>Vitamin {c2n::A}<br>Vitamin {c2n::D}<br>Vitamin {c3n::E}<br>Vitamin {c3n::K}", "extra": ""},
+ {"deck": "AutoCloze Scratch::Demo", "text": "*Melanoma* [r]*<*[/r]{c1::1}* mm* deep is resected with a(n) {c2::1}* cm* *margin*", "extra": ""},
+ {"deck": "AutoCloze Scratch::Demo", "text": "*Acute cholecystitis* {c1g::is::is/is not?} treated with {c2::early cholecystectomy::2 words}", "extra": ""}
+]
