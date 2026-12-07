@@ -68,12 +68,20 @@ wins, as long as the card still has exactly one defensible answer.
   can, high, elevated, `>`, `≥`); red `rgb(255, 0, 0)` for the negated or downward pole (is
   not, cannot, low, decreased, `<`, `≤`). Colour follows direction, not desirability. A
   coloured word is always bold.
+- **Directional prefixes.** For increase/decrease words, cloze only the prefix, coloured, with
+  no hint, and leave the rest of the word bold outside the cloze: `{c1g::in}*creases*`,
+  `{c1r::de}*creased*`. Hyper/hypo words work the same way but keep the hint
+  (`{c1r::hypo::hypo/hyper?}*kalemia*`). High/low, up/down, and more/less stay whole-word
+  clozes with a hint that names the lower pole first (`low/high?`).
+- **Severity words.** In the Text field, mild and mildly are green; severe and severely are
+  red; moderate is not coloured. Nonsevere, hints, and the Extra field are never coloured
+  for severity.
 - Do not cloze a term many things would satisfy. Test the inverse: if more than one answer
   fits the blank, add back the minimum context. A card that makes the reader hesitate has failed.
 - Plain hyphens only. Never an en or em dash, ranges included.
 - **Extra field:** optional, a hook of about 6 words, never a paragraph. It opens with a blank
-  line (`<br>`), prose is italic, mnemonics bold the aligned letters. Text lines sit above
-  images. Images follow the `image-enrich` skill's rules.
+  line (`<br>`), prose is italic, mnemonics bold the aligned letters. A mnemonic sits on its
+  own line, not italic, directly above the first image. Text lines sit above images. Images follow the `image-enrich` skill's rules.
 
 ## Drafting markers
 

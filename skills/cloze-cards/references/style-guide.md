@@ -158,6 +158,15 @@ and is not a density target; expect roughly half the rendered tokens to be bold.
 - Colour the directional word wherever it sits, stem included. A coloured word is never left unbolded.
 - Operators take colour by direction, not desirability: `GFR <60` is red, `polyps >0.5 cm` is green.
 - A card may carry several coloured words when they share a pole; it must not mix poles on one axis.
+- Directional prefixes: for increase/decrease words, cloze only the prefix, coloured, with no
+  hint; the rest of the word is bold outside the cloze:
+  `{{c1::<span style="color: rgb(0, 176, 80);"><b>in</b></span>}}<b>creases</b>`,
+  `{{c1::<span style="color: rgb(255, 0, 0);"><b>de</b></span>}}<b>creased</b>`.
+  Hyper/hypo words are built the same way but keep the hint `hypo/hyper?`.
+- High/low, up/down, and more/less stay whole-word clozes, with a hint that names the lower
+  pole first: `low/high?`, `down/up?`, `less/more?`.
+- Severity: in the Text field, mild and mildly are green; severe and severely are red;
+  moderate is not coloured. Nonsevere, hints, and the Extra field are never coloured for severity.
 
 ## 9. The unique-answer rule
 
@@ -172,7 +181,9 @@ must be pinned, name the operation or setting.
 - Always formatted. Prose comments are italic. Mnemonics bold the aligned letters:
   `<b>B</b>ochda<b>L</b>ek - <b>B</b>ack, <b>L</b>eft`.
 - Every non-empty Extra opens with `<br>`, so the comment does not sit flush under the card.
-- Order: `<br>`, italic text lines, then the image. Text always sits above images.
+- A mnemonic goes on its own line, not italic, directly above the first image (or last, when
+  there is no image).
+- Order: `<br>`, italic text lines, the mnemonic line, then the image. Text always sits above images.
 - Never a bare number or "Figure 2" as the whole Extra.
 - Images: see the `image-enrich` skill (heights in exact 50 px steps, one merged file per note, crisp crops only, no duplicates).
 
