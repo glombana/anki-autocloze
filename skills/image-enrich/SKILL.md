@@ -60,6 +60,11 @@ renders each table as an image and writes an `accept.json` for step 5.
   white margins on all 4 sides; never cut mid-line or crop through text. When a block runs
   across a page break, stitch the parts into one continuous image and drop the page headers
   and footers. Height is an exact multiple of 50 px, like every other image.
+- **Text excerpts** are whole lines, about 700 px wide at most, with the phrase the card
+  tests highlighted. A screenshot of a question-bank explanation is cropped to the sentences
+  that back the card's fact, or to its summary box alone, never the whole page.
+- A hook the card already states is dropped. Small sharp images stay at their native size
+  when reaching 350 px would mean upscaling.
 - **No duplicates.** Never two versions of one picture on a note (plain plus annotated, or the
   same figure from two books). Keep the more informative one.
 - Related-concept images are welcome: a card on one variant can show all the variants.

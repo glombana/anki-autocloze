@@ -88,6 +88,30 @@ wins, as long as the card still has exactly one defensible answer.
   line (`<br>`), prose is italic, mnemonics bold the aligned letters. A mnemonic sits on its
   own line, not italic, directly above the first image. Text lines sit above images. Images follow the `image-enrich` skill's rules.
 
+## Fitting cards into an existing deck
+
+- **Check the deck before adding.** Dump the target deck and compare each new card with
+  what is there. A near-duplicate is not added; rewrite it into a neighbouring fact the
+  deck lacks. When a new card contradicts an existing one, do not add it: list the conflict
+  for the user with both versions and the source.
+- **Coverage gaps.** To find what a source covers and the deck does not, match the source
+  line by line against the deck text. Paraphrase leaves about half the lines unmatched even
+  in a well-covered chapter, so treat the score as a way to rank chapters, then read the
+  weakest ones by hand.
+- **Porting cards from another deck.** Keep only cards relevant to the target deck, drop
+  what it already covers, rewrite the rest into this style, and merge into the matching
+  existing card where one exists.
+- **One question, several cards.** When several cards come from one source item that has an
+  image, the image goes on every one of them, not only the first.
+- **Use the deck's own note type** and its exact field names. A package built on a
+  look-alike note type makes Anki create a second note type on import.
+- **A user's mnemonics** go on every card whose fact they cover, in the Extra field,
+  formatted as the Extra rules say. Add them without replacing what is there.
+- **Never overwrite live edits.** If the user is studying or editing the deck, re-read each
+  note just before writing and skip any note that changed since it was read.
+- Formula cards that need aligned lines hide the filler text with
+  `<span style="visibility: hidden;">`, never with a colour matched to the card background.
+
 ## Drafting markers
 
 ```
@@ -111,3 +135,14 @@ Answer with cards, not questions; ask only when a decision truly blocks. When th
 corrects one card, extract the general rule, sweep the whole batch for it, and offer to save
 it to their `autocloze-style.md` so later batches follow it. Report honestly when a rule and
 their correction disagree.
+
+## Collection safety
+
+- Talk to Anki only through AnkiConnect. Never open, query, or copy `collection.anki2`
+  while Anki is running; reading the live file with a database tool can corrupt it. Back up
+  through AnkiConnect, or with Anki closed.
+- Deleting notes or decks, other than notes the current run added, needs the user's own
+  explicit go-ahead for that deletion.
+- Media file names: use lowercase names. Storing media through AnkiConnect can change the
+  case of a file name, which breaks references that depend on mixed case. Before storing,
+  check the new name against the media already in the collection; Anki caches by file name.

@@ -72,3 +72,7 @@ given standing approval. Then, every time:
 - Never delete decks, cards, or notes other than the ones the current run added.
 - Never change note types, deck options, or scheduling.
 - Never send the user's cards anywhere outside their computer.
+- Never open, query, or copy `collection.anki2` while Anki is running; reading the live file
+  with a database tool can corrupt it. Back up through AnkiConnect, or with Anki closed.
+- Use lowercase media file names. Storing media through AnkiConnect can change the case of a
+  file name, which breaks references that depend on mixed case.
