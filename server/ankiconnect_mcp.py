@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Anki AutoCloze MCP server: a small, dependency-free stdio bridge to the AnkiConnect add-on.
+"""AutoCloze Flashcards MCP server: a small, dependency-free stdio bridge to the AnkiConnect add-on.
 
 Every tool that changes notes backs up the fields it touches first and reports the backup
 path; restore_backup undoes it. Nothing here deletes decks or cards.

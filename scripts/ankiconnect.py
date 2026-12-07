@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Shared AnkiConnect client and settings for Anki AutoCloze.
+"""Shared AnkiConnect client and settings for AutoCloze Flashcards.
 
 Settings come from environment variables, then from an optional autocloze.json
 in the working directory, then from the defaults below:

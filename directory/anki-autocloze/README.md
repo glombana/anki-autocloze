@@ -1,4 +1,4 @@
-# Anki AutoCloze (directory edition)
+# AutoCloze Flashcards (directory edition)
 
 Automatically generate, illustrate, and proof Anki cloze cards from your own study sources,
 through the AnkiConnect add-on. This edition holds the skills only: Claude talks to

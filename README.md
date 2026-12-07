@@ -1,4 +1,4 @@
-# Anki AutoCloze
+# AutoCloze Flashcards
 
 A Claude Code plugin that automatically generates Anki cloze cards from your own study
 sources, adds fitting images to them, and proofs the deck, all through the AnkiConnect add-on.
