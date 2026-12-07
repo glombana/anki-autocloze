@@ -1,7 +1,7 @@
 {
   "name": "anki-autocloze",
-  "displayName": "Anki AutoCloze",
-  "version": "0.1.0",
+  "displayName": "AutoCloze Flashcards",
+  "version": "0.1.1",
   "description": "Automatically generate, illustrate, and proof Anki cloze cards from your own study sources, through the AnkiConnect add-on.",
   "author": {
     "name": "Greg Lombana",

@@ -1,6 +1,6 @@
 # Privacy
 
-Anki AutoCloze collects nothing.
+AutoCloze Flashcards collects nothing.
 
 - The plugin has no server, no analytics, and no telemetry. Its authors receive no data.
 - It talks only to the AnkiConnect add-on on your own computer (`127.0.0.1:8765`). Your cards,

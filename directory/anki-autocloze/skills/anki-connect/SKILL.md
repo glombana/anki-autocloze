@@ -1,6 +1,6 @@
 ---
 name: anki-connect
-description: How to read and write the user's Anki collection safely through the AnkiConnect add-on's local HTTP API - checking the connection, finding notes, adding cloze notes, updating fields with a backup first, storing images, and undoing a write. Use whenever another Anki AutoCloze skill needs to talk to Anki.
+description: How to read and write the user's Anki collection safely through the AnkiConnect add-on's local HTTP API - checking the connection, finding notes, adding cloze notes, updating fields with a backup first, storing images, and undoing a write. Use whenever another AutoCloze Flashcards skill needs to talk to Anki.
 ---
 
 # Talking to Anki through AnkiConnect
