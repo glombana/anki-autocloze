@@ -28,6 +28,11 @@ Needs judgment; list these for the user:
 - several images stacked in one Extra: merge them into one file (see `image-enrich`)
 - soft images (upscaled or low resolution): re-crop from the source; do not upscale
 - images under 350 px or over 800 px tall
+- mnemonics that are italic, share a line with prose, or do not sit directly above the first image
+- source-text screenshots cut mid-line, split at a page break, or with uneven margins
+- increase/decrease words clozed whole instead of by prefix; severity words (mild, severe)
+  left uncoloured in Text, or coloured in Extra
+- stacked images not ordered narrowest on top
 - articles bolded in the middle of a bold run, unbolded cloze answers, cards phrased as
   questions, cards opening with an article
 

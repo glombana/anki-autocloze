@@ -43,8 +43,8 @@ renders each table as an image and writes an `accept.json` for step 5.
 
 ## Layout rules
 
-- Extra order: `<br>`, italic text lines, then the image. An image is never flush at the top
-  of Extra, and text never sits below an image.
+- Extra order: `<br>`, italic text lines, the mnemonic line (its own line, not italic), then
+  the image. An image is never flush at the top of Extra, and text never sits below an image.
 - **Height is an exact multiple of 50 px, tables included.** Figures 350-500; dense figures
   and tables up to 600; 800 at most for a huge source image. Render tables at their target
   height instead of resizing to a fixed width.
@@ -54,6 +54,12 @@ renders each table as an image and writes an `accept.json` for step 5.
 - **One image file per note.** Two related figures are stitched side by side into one file
   (equal height, 20 px white gap, 1200 px wide at most). Separate `<img>` tags wrap in a narrow
   window. At most 2 figures per row; tables and text excerpts always stand alone.
+- **Stacked images** (when a note does carry several) go narrowest on top, widest on the bottom.
+- **Source-text screenshots** (an excerpt of the user's own notes or reading, used when no
+  figure fits): capture the whole bullet block together with its section heading; keep equal
+  white margins on all 4 sides; never cut mid-line or crop through text. When a block runs
+  across a page break, stitch the parts into one continuous image and drop the page headers
+  and footers. Height is an exact multiple of 50 px, like every other image.
 - **No duplicates.** Never two versions of one picture on a note (plain plus annotated, or the
   same figure from two books). Keep the more informative one.
 - Related-concept images are welcome: a card on one variant can show all the variants.
