@@ -16,7 +16,7 @@ def _plugin_version():
         with open(path) as f:
             return json.load(f)["version"]
     except Exception:
-        return "0.1.3"
+        return "0.1.4"
 
 
 VERSION = _plugin_version()
@@ -133,7 +133,7 @@ def handle(msg):
     if m == "initialize":
         pv = msg.get("params", {}).get("protocolVersion", "2024-11-05")
         return {"jsonrpc": "2.0", "id": i, "result": {"protocolVersion": pv, "capabilities": {"tools": {}},
-                                                      "serverInfo": {"name": "anki-autocloze", "version": VERSION}}}
+                                                      "serverInfo": {"name": "autocloze-flashcards", "version": VERSION}}}
     if m == "ping":
         return {"jsonrpc": "2.0", "id": i, "result": {}}
     if m == "tools/list":
