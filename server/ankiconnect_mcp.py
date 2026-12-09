@@ -9,7 +9,17 @@ import sys, os, json, base64
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
 import ankiconnect as A  # noqa: E402
 
-VERSION = "0.1.0"
+def _plugin_version():
+    """Read the version from the plugin manifest so the server never drifts from it."""
+    try:
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".claude-plugin", "plugin.json")
+        with open(path) as f:
+            return json.load(f)["version"]
+    except Exception:
+        return "0.1.3"
+
+
+VERSION = _plugin_version()
 
 
 def t_status(_):
