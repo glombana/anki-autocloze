@@ -14,8 +14,8 @@ image on nearly every card.
 In Claude Code:
 
 ```
-/plugin marketplace add glombana/anki-autocloze
-/plugin install anki-autocloze@anki-autocloze
+/plugin marketplace add glombana/autocloze-flashcards
+/plugin install autocloze-flashcards@autocloze-flashcards
 ```
 
 Requirements:
@@ -32,7 +32,7 @@ scratch deck that it creates and removes.
 ## Anthropic plugin directory
 
 The directory accepts skills-only plugins from unverified authors, so a Markdown-only edition
-lives in [`directory/anki-autocloze`](directory/anki-autocloze). It has the same skills, and
+lives in [`directory/autocloze-flashcards`](directory/autocloze-flashcards). It has the same skills, and
 Claude talks to AnkiConnect directly. The full edition below adds the scripts and the MCP server.
 
 ## What you get

@@ -1,14 +1,14 @@
 {
-  "name": "anki-autocloze",
+  "name": "autocloze-flashcards",
   "displayName": "AutoCloze Flashcards",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Automatically generate, illustrate, and proof Anki cloze cards from your own study sources, through the AnkiConnect add-on.",
   "author": {
     "name": "Greg Lombana",
     "url": "https://github.com/glombana"
   },
-  "homepage": "https://github.com/glombana/anki-autocloze",
-  "repository": "https://github.com/glombana/anki-autocloze",
+  "homepage": "https://github.com/glombana/autocloze-flashcards",
+  "repository": "https://github.com/glombana/autocloze-flashcards",
   "license": "MIT",
   "keywords": [
     "anki",
@@ -19,7 +19,7 @@
     "study",
     "medical-education"
   ],
-  "documentationUrl": "https://github.com/glombana/anki-autocloze#readme",
-  "supportUrl": "https://github.com/glombana/anki-autocloze/issues",
-  "privacyPolicyUrl": "https://github.com/glombana/anki-autocloze/blob/main/PRIVACY.md"
+  "documentationUrl": "https://github.com/glombana/autocloze-flashcards#readme",
+  "supportUrl": "https://github.com/glombana/autocloze-flashcards/issues",
+  "privacyPolicyUrl": "https://github.com/glombana/autocloze-flashcards/blob/main/PRIVACY.md"
 }

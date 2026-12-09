@@ -1,13 +1,13 @@
 {
-  "name": "anki-autocloze",
+  "name": "autocloze-flashcards",
   "owner": { "name": "Greg Lombana", "url": "https://github.com/glombana" },
   "metadata": { "description": "AutoCloze Flashcards: automatic Anki cloze card generation, image enrichment, and proofing." },
   "plugins": [
     {
-      "name": "anki-autocloze",
+      "name": "autocloze-flashcards",
       "source": "./",
       "description": "Automatically generate, illustrate, and proof Anki cloze cards from your own study sources, through the AnkiConnect add-on.",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "author": { "name": "Greg Lombana" },
       "license": "MIT",
       "category": "productivity",
