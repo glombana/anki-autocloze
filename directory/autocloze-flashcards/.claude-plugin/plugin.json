@@ -1,7 +1,7 @@
 {
   "name": "autocloze-flashcards",
   "displayName": "AutoCloze Flashcards",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Automatically generate, illustrate, and proof Anki cloze cards from your own study sources, through the AnkiConnect add-on.",
   "author": {
     "name": "Greg Lombana",
@@ -19,7 +19,7 @@
     "study",
     "medical-education"
   ],
-  "documentationUrl": "https://github.com/glombana/autocloze-flashcards#readme",
+  "documentationUrl": "https://github.com/glombana/autocloze-flashcards",
   "supportUrl": "https://github.com/glombana/autocloze-flashcards/issues",
   "privacyPolicyUrl": "https://github.com/glombana/autocloze-flashcards/blob/main/PRIVACY.md"
 }

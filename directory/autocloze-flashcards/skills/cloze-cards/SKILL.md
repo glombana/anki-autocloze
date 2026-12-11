@@ -10,8 +10,8 @@ them in Anki. The style was built over tens of thousands of written cards and we
 100,000 reviews. It was developed for medicine, and the examples are medical, but nothing in
 it is specific to medicine.
 
-Full rules with examples: `references/style-guide.md`. Read it before a first batch. If the
-user's project has its own `autocloze-style.md`, its rules win over these defaults.
+Full rules with examples are in the style guide in this skill's references folder. Read it before a first batch. If the
+user's project has its own AutoCloze style file (autocloze-style), its rules win over these defaults.
 
 ## Workflow
 
@@ -28,7 +28,7 @@ user's project has its own `autocloze-style.md`, its rules win over these defaul
    score, criterion set, and procedure variant must have produced a card. Say in the delivery
    message what did not become a card. Silent drops are the worst failure.
 5. **Check.** Convert markers to HTML, then check every card against the batch checklist in
-   `references/style-guide.md` section 12. Fix every failure before adding.
+   the style guide's section 12. Fix every failure before adding.
 6. **Add to Anki** with the `anki-connect` skill: dry run, show the user the count, then add
    with duplicates refused and an undo file saved. Never write to a user's deck without their
    go-ahead for that batch. The defaults fit Anki's built-in Cloze note type.
@@ -128,5 +128,5 @@ The *4* {c1::fat-soluble vitamins::3 words}:<br><br>Vitamin {c2n::A}<br>Vitamin 
 
 Answer with cards, not questions; ask only when a decision truly blocks. When the user
 corrects one card, extract the general rule, sweep the whole batch for it, and offer to save
-it to their `autocloze-style.md` so later batches follow it. Report honestly when a rule and
+it to their autocloze-style file so later batches follow it. Report honestly when a rule and
 their correction disagree.
