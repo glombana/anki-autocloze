@@ -5,17 +5,14 @@ description: How to read and write the user's Anki collection safely through the
 
 # Talking to Anki through AnkiConnect
 
-AnkiConnect is an Anki add-on (code `2055492159`) that serves a JSON API at
-`http://127.0.0.1:8765` while Anki is open on the same computer. Every request is a POST
+AnkiConnect is an Anki add-on (code `2055492159`) that serves a JSON API on its default local
+port, 8765, on the loopback interface, while Anki is open on the same computer. Every request is a POST
 with `{"action": ..., "version": 6, "params": {...}}`. The reply is `{"result": ..., "error": ...}`;
 treat a non-null `error` as a failure.
 
-This edition of the plugin ships no scripts. Make the calls with whatever HTTP tool is
-available in the session, for example:
-
-```
-curl -s http://127.0.0.1:8765 -X POST -d '{"action":"version","version":6}'
-```
+This edition of the plugin ships no scripts. Make the calls with whatever HTTP client the
+session offers: POST the JSON body above to AnkiConnect's local port. The first call is always
+`{"action": "version", "version": 6}`.
 
 For more than a handful of notes, write a short script in the user's working folder that
 does the calls in a loop, show the user what it will do, and run it. The full edition of the
@@ -23,7 +20,7 @@ plugin (see the README) includes ready-made scripts.
 
 ## First call
 
-1. `version`. No reply means Anki is closed or AnkiConnect is not installed; tell the user.
+1. `version`. No reply means Anki is closed or the AnkiConnect add-on is missing; tell the user.
 2. `modelNames`, then `modelFieldNames` for the cloze note type to use (default `Cloze`).
    Field names differ between Anki versions and languages: the first field is the text,
    the extra field is usually `Extra` or `Back Extra`. Never assume; read them.
