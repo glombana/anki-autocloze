@@ -49,8 +49,8 @@ wins, as long as the card still has exactly one defensible answer.
 - Thresholds use `>` and `<`, not over/under/above/below.
 - Clozes appear in reading order (c1 before c2). Aim for about 1.5 cloze groups per note:
   cloze every independently testable fact, not just one.
-- Parallel answers share a c-number and each gets its own cloze and hint. Ranges split:
-  `{{c2::30}}-{{c2::45}}`. Units stay outside the cloze.
+- Parallel answers share a c-number and each gets its own cloze and hint. Ranges split: each end gets
+  its own cloze, both with the same c-number, around a plain hyphen. Units stay outside the cloze.
 - 2 or 3 list members share one c-number; 4 split two and two; 7 or more become two cards.
 - 3 or more members: use the counted-list layout, not a comma run. Count in the stem, the
   list's subject clozed as c1, `<br><br>` after the colon, `<br>` between items, items plain.
@@ -115,13 +115,13 @@ wins, as long as the card still has exactly one defensible answer.
 {c1::answer::hint}     cloze with hint
 {c1g::is::is/is not?}  green answer        {c1r::is not::is/is not?}  red answer
 {c1n::answer}          cloze NOT bolded (counted-list items)
-[g]*>*[/g]  [r]*<*[/r] coloured, bold operator in the stem
+{g}*>*{/g}  {r}*<*{/r} coloured, bold operator in the stem
 ```
 
 ```
-{c1::Toupet} *fundoplications* wrap {c2::270}*°* {c3::posteriorly::anteriorly/posteriorly?}
-*Melanoma* [r]*<*[/r]{c1::1}* mm* deep is resected with a(n) {c2::1}* cm* *margin*
-The *4* {c1::fat-soluble vitamins::3 words}:<br><br>Vitamin {c2n::A}<br>Vitamin {c2n::D}<br>Vitamin {c3n::E}<br>Vitamin {c3n::K}
+{c1::Toupet} *fundoplications* are {c2::partial::partial/complete?} wraps placed {c3::posteriorly::anteriorly/posteriorly?}
+*Ejection fraction* {r}*<*{/r}*40%* defines {c1::HFrEF}, treated with a(n) {c2::SGLT2 inhibitor::2 words}
+The *4* {c1::rotator cuff muscles::3 words}:<br><br>{c2n::Supraspinatus}<br>{c2n::Infraspinatus}<br>{c3n::Teres minor}<br>{c3n::Subscapularis}
 ```
 
 ## Working with the user

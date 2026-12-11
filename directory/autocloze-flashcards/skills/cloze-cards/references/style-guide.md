@@ -62,7 +62,7 @@ add back the minimum context. "Stump pressure" was too short; "stump pressure du
 - Capitalized, no terminal period.
 - `can cause` for adverse effects and complications; `can reveal` for imaging findings.
 - `most commonly` when the fact is a modal association rather than an absolute.
-- A bare percentage needs its referent: `in {{c2::80}}% of cases`. `is X% of` becomes `accounts for X% of`.
+- A bare percentage needs its referent: `in {{c2::N}}% of cases`. `is X% of` becomes `accounts for X% of`.
 - Sex answers are `males` and `females`, hint `sex?`.
 
 ### Coverage
@@ -79,7 +79,7 @@ every table row.
 For triads, criteria, indications, and named sets of 3 or more:
 
 ```
-The <b>4</b> {{c1::<b>fat-soluble vitamins</b>::3 words}}:<br><br>Vitamin {{c2::A}}<br>Vitamin {{c2::D}}<br>Vitamin {{c3::E}}<br>Vitamin {{c3::K}}
+The <b>4</b> {{c1::<b>rotator cuff muscles</b>::3 words}}:<br><br>{{c2::Supraspinatus}}<br>{{c2::Infraspinatus}}<br>{{c3::Teres minor::2 words}}<br>{{c3::Subscapularis}}
 The <b>3</b> {{c1::<b>esophageal adenocarcinoma</b>::2 words}} risk factors:<br><br>{{c2::GERD::risk factor?}}<br>{{c2::Obesity::risk factor?}}<br>{{c2::Barrett esophagus::2 words}}
 ```
 
@@ -192,7 +192,7 @@ must be pinned, name the operation or setting.
 - `a(n)` before every cloze taking an indefinite article; plain `a` or `an` before ordinary words.
 - `the` normally sits outside the cloze.
 - Italicize organism names (`<i>E. coli</i>`) and the statistical `<i>p</i>`.
-- Real Unicode: `≥`, `≤`, `α`, `β`, `µ`, `°`, `×`. Escape `<` and `>` as `&lt;` and `&gt;` in HTML.
+- Real Unicode: `≥`, `≤`, `α`, `β`, `µ`, `°`, `×`. Escape the less-than and greater-than signs as HTML entities.
 - `<sub>` and `<sup>` for true subscripts and superscripts.
 - Plain hyphens only; never en or em dashes.
 - Read the rendered sentence for grammar after any pluralization pass.
