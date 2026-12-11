@@ -39,7 +39,7 @@ Needs judgment; list these for the user:
 Then check bolding by reading, not by script: the answer, the stem's key terms, the
 qualifier that changes the decision, units after clozed numbers, and symbols between bold
 runs are bold; articles and connective words are not. Full rules are in the `cloze-cards`
-skill's `references/style-guide.md`; check any rewritten text against its section 12.
+skill's style guide; check any rewritten text against its section 12.
 
 ## Pass 2: purposeful cards
 
@@ -62,4 +62,4 @@ protocol. New cards for gaps go through the `cloze-cards` skill.
 ## When a correction comes in
 
 One corrected card means a class of cards. Extract the rule, sweep the whole deck for it, and
-offer to record it in the project's `autocloze-style.md`.
+offer to record it in the project's autocloze-style file.

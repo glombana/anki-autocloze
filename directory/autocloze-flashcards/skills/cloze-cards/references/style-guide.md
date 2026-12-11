@@ -1,6 +1,6 @@
 # Cloze card style guide
 
-Defaults for the `cloze-cards` skill. A project-level `autocloze-style.md` overrides anything here.
+Defaults for the `cloze-cards` skill. A project-level autocloze-style file overrides anything here.
 
 ## 1. Word economy
 

@@ -16,7 +16,7 @@ session offers: POST the JSON body above to AnkiConnect's local port. The first 
 
 For more than a handful of notes, write a short script in the user's working folder that
 does the calls in a loop, show the user what it will do, and run it. The full edition of the
-plugin (see the README) includes ready-made scripts.
+plugin includes ready-made scripts.
 
 ## First call
 
