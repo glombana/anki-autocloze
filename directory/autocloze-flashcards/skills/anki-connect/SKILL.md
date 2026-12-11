@@ -42,7 +42,7 @@ given standing approval. Then, every time:
 1. **Dry run.** Report what would change: number of notes, new decks, a few examples.
 2. **Back up.** Read the current value of every field you will change with `notesInfo` and
    save it to a dated JSON file in the user's working folder
-   (`autocloze-backup-YYYY-MM-DD_HHMMSS.json`, rows of `noteId`, `field`, `value`).
+   (named autocloze-backup with the date and time, rows of `noteId`, `field`, `value`).
 3. **Skip changed notes.** If a field no longer equals the value you read when planning the
    edit, skip that note and report it. Never overwrite the user's own later edits.
 4. **Write** with `updateNoteFields` (`{"note": {"id": ..., "fields": {...}}}`), batched in
