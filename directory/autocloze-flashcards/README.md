@@ -5,7 +5,7 @@ through the AnkiConnect add-on. This edition holds the skills only: Claude talks
 AnkiConnect directly, following a backup-first safety protocol.
 
 The full edition, with ready-made scripts and a local MCP server, lives in the
-[repository root](https://github.com/glombana/autocloze-flashcards).
+[repository root](https://github.com/glombana/AutoCloze-Flashcards).
 
 *Not affiliated with or endorsed by Anki or Ankitects. "Anki" is a trademark of Ankitects Pty Ltd.*
 

@@ -14,7 +14,7 @@ image on nearly every card.
 In Claude Code:
 
 ```
-/plugin marketplace add glombana/autocloze-flashcards
+/plugin marketplace add glombana/AutoCloze-Flashcards
 /plugin install autocloze-flashcards@autocloze-flashcards
 ```
 
